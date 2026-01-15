@@ -167,7 +167,7 @@ The book talks about the importance of doing distraction free work and tips on h
 
 - Clifford Nass's research -- multitaskers: can't filter out irrelevancy, can't manage working memory, chronically distracted, irrelevant parts of the brain fire when working on a specific task. They are prpetty much "mental wrecks".
 
-- The worst part is that multitaskers don't realize and their brain is being "rewired". Once your brain is accustomed to on-demand distraction, it's thard to share the addiction even when you want to focus.
+- The worst part is that multitaskers don't realize and their brain is being "rewired". Once your brain is accustomed to on-demand distraction, it's hard to share the addiction even when you want to focus.
 
 - So, when you're waiting 5-minutes in the line or for your friend to arrive, don't use your phone. Use that time for leisure and day dreaming.This helps you extend how deep you can go when you work. Or you'll become a mental wreck.
 
